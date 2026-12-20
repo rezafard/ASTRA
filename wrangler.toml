@@ -12,7 +12,7 @@ binding = "AI"            # Workers AI (رایگان در سقف روزانه) �
 [[d1_databases]]
 binding = "DB"            # پایگاه داده پیش‌بینی‌ها
 database_name = "astra"
-database_id = "REPLACE_WITH_YOUR_D1_ID"   # خروجی: npx wrangler d1 create astra
+database_id = "b501e190-50b5-46e6-a9e5-bd859df2bae7"   # خروجی: npx wrangler d1 create astra
 
 [vars]
 AI_MODEL = "@cf/meta/llama-3.1-8b-instruct"
