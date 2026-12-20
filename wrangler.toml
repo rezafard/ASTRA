@@ -1,0 +1,18 @@
+name = "astra"
+main = "src/index.js"
+compatibility_date = "2025-03-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+[ai]
+binding = "AI"            # Workers AI (رایگان در سقف روزانه) برای چت هوشمند
+
+[[d1_databases]]
+binding = "DB"            # پایگاه داده پیش‌بینی‌ها
+database_name = "astra"
+database_id = "REPLACE_WITH_YOUR_D1_ID"   # خروجی: npx wrangler d1 create astra
+
+[vars]
+AI_MODEL = "@cf/meta/llama-3.1-8b-instruct"

@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS predictions (id INTEGER PRIMARY KEY AUTOINCREMENT, title TEXT NOT NULL, text TEXT DEFAULT '', category TEXT DEFAULT 'general', target_date TEXT NOT NULL, confidence INTEGER DEFAULT 50, basis TEXT DEFAULT '{}', outcome TEXT DEFAULT 'pending', outcome_note TEXT DEFAULT '', created TEXT DEFAULT (datetime('now')), resolved TEXT);
